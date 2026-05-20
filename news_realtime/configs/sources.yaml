@@ -1,0 +1,7 @@
+sources:
+  - name: Reuters World
+    url: https://feeds.reuters.com/reuters/worldNews
+  - name: NYT Home
+    url: https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+  - name: Hacker News Front
+    url: https://hnrss.org/frontpage
